@@ -1,0 +1,1 @@
+Welcome to the Paloma-Pies wiki! This project is all about making things from scratch with love!
